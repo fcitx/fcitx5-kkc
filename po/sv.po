@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fcitx5-kkc\n"
 "Report-Msgid-Bugs-To: fcitx-dev@googlegroups.com\n"
-"POT-Creation-Date: 2026-09-04 20:24+0000\n"
+"POT-Creation-Date: 2026-12-21 20:24+0000\n"
 "PO-Revision-Date: 2017-12-19 22:05+0000\n"
 "Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/fcitx/teams/12005/sv/)\n"
@@ -21,7 +21,7 @@ msgstr ""
 
 #: gui/shortcutwidget.cpp:58
 msgid "Shortcut Manager"
-msgstr "Genvägshanterare"
+msgstr "Snabbtangenthanterare"
 
 #: gui/shortcutwidget.cpp:67
 msgid "Save Changes"
@@ -61,11 +61,11 @@ msgstr "Katakana med halv bredd"
 
 #: gui/shortcutmodel.cpp:38 src/kkc.cpp:192 src/kkc.h:43 src/kkc.h:47
 msgid "Latin"
-msgstr "Latinsk"
+msgstr "Latinskt"
 
 #: gui/shortcutmodel.cpp:38 src/kkc.cpp:193 src/kkc.h:43 src/kkc.h:48
 msgid "Wide latin"
-msgstr "Latinsk med full bredd"
+msgstr "Latinskt med full bredd"
 
 #: gui/shortcutmodel.cpp:38 src/kkc.cpp:194 src/kkc.h:48
 msgid "Direct input"
@@ -117,7 +117,7 @@ msgstr "Japanska"
 
 #: src/kkc.h:44
 msgid "Wide latin Japanese"
-msgstr "Japanska med latinsk fullbredd"
+msgstr "Japanska med latinska tecken i full bredd"
 
 #: src/kkc.h:85
 msgid "Rule"
@@ -161,7 +161,7 @@ msgstr "Markör ned"
 
 #: src/kkc.h:122
 msgid "Show Annotation"
-msgstr "Visa anteckning"
+msgstr "Visa kommentarer"
 
 #: src/kkc.h:126
 msgid "Number candidate of Triggers To Show Candidate Window"
